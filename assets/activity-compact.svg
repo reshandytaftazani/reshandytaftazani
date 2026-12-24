@@ -98,22 +98,22 @@
 
   <!-- 30 Bars -->
   <g transform="translate(32, 54)">
-    <rect x="0" y="88" width="10" height="2" rx="1" fill="#21262d" />
-    <rect class="bar" style="animation-delay: 0.06s" x="14" y="0" width="10" height="90" rx="1.5" fill="#34D399" stroke="#10B981" stroke-width="1" />
-    <rect class="bar" style="animation-delay: 0.08s" x="28" y="38" width="10" height="52" rx="1.5" fill="#10B981" />
+    <rect class="bar" style="animation-delay: 0.04s" x="0" y="0" width="10" height="90" rx="1.5" fill="#34D399" stroke="#10B981" stroke-width="1" />
+    <rect class="bar" style="animation-delay: 0.06s" x="14" y="38" width="10" height="52" rx="1.5" fill="#10B981" />
+    <rect x="28" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="42" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="56" y="88" width="10" height="2" rx="1" fill="#21262d" />
-    <rect x="70" y="88" width="10" height="2" rx="1" fill="#21262d" />
-    <rect class="bar" style="animation-delay: 0.16s" x="84" y="88" width="10" height="2" rx="1.5" fill="#047857" />
+    <rect class="bar" style="animation-delay: 0.14s" x="70" y="88" width="10" height="2" rx="1.5" fill="#047857" />
+    <rect x="84" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="98" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="112" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="126" y="88" width="10" height="2" rx="1" fill="#21262d" />
-    <rect x="140" y="88" width="10" height="2" rx="1" fill="#21262d" />
-    <rect class="bar" style="animation-delay: 0.26s" x="154" y="88" width="10" height="2" rx="1.5" fill="#047857" />
-    <rect class="bar" style="animation-delay: 0.28s" x="168" y="77" width="10" height="13" rx="1.5" fill="#047857" />
-    <rect class="bar" style="animation-delay: 0.3s" x="182" y="11" width="10" height="79" rx="1.5" fill="#34D399" stroke="#10B981" stroke-width="1" />
-    <rect class="bar" style="animation-delay: 0.32s" x="196" y="59" width="10" height="31" rx="1.5" fill="#059669" />
-    <rect class="bar" style="animation-delay: 0.34s" x="210" y="61" width="10" height="29" rx="1.5" fill="#059669" />
+    <rect class="bar" style="animation-delay: 0.24s" x="140" y="88" width="10" height="2" rx="1.5" fill="#047857" />
+    <rect class="bar" style="animation-delay: 0.26s" x="154" y="77" width="10" height="13" rx="1.5" fill="#047857" />
+    <rect class="bar" style="animation-delay: 0.28s" x="168" y="11" width="10" height="79" rx="1.5" fill="#34D399" stroke="#10B981" stroke-width="1" />
+    <rect class="bar" style="animation-delay: 0.3s" x="182" y="59" width="10" height="31" rx="1.5" fill="#059669" />
+    <rect class="bar" style="animation-delay: 0.32s" x="196" y="61" width="10" height="29" rx="1.5" fill="#059669" />
+    <rect x="210" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="224" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="238" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="252" y="88" width="10" height="2" rx="1" fill="#21262d" />
@@ -121,12 +121,12 @@
     <rect x="280" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="294" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="308" y="88" width="10" height="2" rx="1" fill="#21262d" />
-    <rect x="322" y="88" width="10" height="2" rx="1" fill="#21262d" />
-    <rect class="bar" style="animation-delay: 0.52s" x="336" y="83" width="10" height="7" rx="1.5" fill="#047857" />
-    <rect class="bar" style="animation-delay: 0.54s" x="350" y="69" width="10" height="21" rx="1.5" fill="#047857" />
-    <rect class="bar" style="animation-delay: 0.56s" x="364" y="56" width="10" height="34" rx="1.5" fill="#059669" />
-    <rect class="bar" style="animation-delay: 0.58s" x="378" y="83" width="10" height="7" rx="1.5" fill="#047857" />
-    <rect class="bar" style="animation-delay: 0.6s" x="392" y="88" width="10" height="2" rx="1.5" fill="#047857" />
+    <rect class="bar" style="animation-delay: 0.5s" x="322" y="83" width="10" height="7" rx="1.5" fill="#047857" />
+    <rect class="bar" style="animation-delay: 0.52s" x="336" y="69" width="10" height="21" rx="1.5" fill="#047857" />
+    <rect class="bar" style="animation-delay: 0.54s" x="350" y="56" width="10" height="34" rx="1.5" fill="#059669" />
+    <rect class="bar" style="animation-delay: 0.56s" x="364" y="83" width="10" height="7" rx="1.5" fill="#047857" />
+    <rect class="bar" style="animation-delay: 0.58s" x="378" y="88" width="10" height="2" rx="1.5" fill="#047857" />
+    <rect x="392" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="406" y="88" width="10" height="2" rx="1" fill="#21262d" />
 
     <!-- Dashed Average Line -->
@@ -135,10 +135,10 @@
 
   <!-- X-Axis Labels -->
   <g transform="translate(32, 165)">
-    <text x="0" y="0" class="axis-tick mono">Nov 24</text>
-    <text x="105" y="0" class="axis-tick mono">Dec 01</text>
-    <text x="210" y="0" class="axis-tick mono">Dec 09</text>
-    <text x="315" y="0" class="axis-tick mono">Dec 16</text>
+    <text x="0" y="0" class="axis-tick mono">Nov 25</text>
+    <text x="105" y="0" class="axis-tick mono">Dec 02</text>
+    <text x="210" y="0" class="axis-tick mono">Dec 10</text>
+    <text x="315" y="0" class="axis-tick mono">Dec 17</text>
     <text x="405" y="0" class="axis-tick mono" fill="#10B981" font-weight="600">Today</text>
   </g>
 </svg>
