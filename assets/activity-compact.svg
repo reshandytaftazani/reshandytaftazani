@@ -100,12 +100,12 @@
   <g transform="translate(32, 54)">
     <rect x="0" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="14" y="88" width="10" height="2" rx="1" fill="#21262d" />
-    <rect x="28" y="88" width="10" height="2" rx="1" fill="#21262d" />
-    <rect class="bar" style="animation-delay: 0.1s" x="42" y="87" width="10" height="3" rx="1.5" fill="#047857" />
-    <rect class="bar" style="animation-delay: 0.12s" x="56" y="75" width="10" height="15" rx="1.5" fill="#047857" />
-    <rect class="bar" style="animation-delay: 0.14s" x="70" y="0" width="10" height="90" rx="1.5" fill="#34D399" stroke="#10B981" stroke-width="1" />
-    <rect class="bar" style="animation-delay: 0.16s" x="84" y="54" width="10" height="36" rx="1.5" fill="#059669" />
-    <rect class="bar" style="animation-delay: 0.18s" x="98" y="57" width="10" height="33" rx="1.5" fill="#059669" />
+    <rect class="bar" style="animation-delay: 0.08s" x="28" y="87" width="10" height="3" rx="1.5" fill="#047857" />
+    <rect class="bar" style="animation-delay: 0.1s" x="42" y="75" width="10" height="15" rx="1.5" fill="#047857" />
+    <rect class="bar" style="animation-delay: 0.12s" x="56" y="0" width="10" height="90" rx="1.5" fill="#34D399" stroke="#10B981" stroke-width="1" />
+    <rect class="bar" style="animation-delay: 0.14s" x="70" y="54" width="10" height="36" rx="1.5" fill="#059669" />
+    <rect class="bar" style="animation-delay: 0.16s" x="84" y="57" width="10" height="33" rx="1.5" fill="#059669" />
+    <rect x="98" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="112" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="126" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="140" y="88" width="10" height="2" rx="1" fill="#21262d" />
@@ -113,12 +113,12 @@
     <rect x="168" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="182" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="196" y="88" width="10" height="2" rx="1" fill="#21262d" />
-    <rect x="210" y="88" width="10" height="2" rx="1" fill="#21262d" />
-    <rect class="bar" style="animation-delay: 0.36s" x="224" y="81" width="10" height="9" rx="1.5" fill="#047857" />
-    <rect class="bar" style="animation-delay: 0.38s" x="238" y="66" width="10" height="24" rx="1.5" fill="#059669" />
-    <rect class="bar" style="animation-delay: 0.4s" x="252" y="51" width="10" height="39" rx="1.5" fill="#059669" />
-    <rect class="bar" style="animation-delay: 0.42s" x="266" y="81" width="10" height="9" rx="1.5" fill="#047857" />
-    <rect class="bar" style="animation-delay: 0.44s" x="280" y="87" width="10" height="3" rx="1.5" fill="#047857" />
+    <rect class="bar" style="animation-delay: 0.34s" x="210" y="81" width="10" height="9" rx="1.5" fill="#047857" />
+    <rect class="bar" style="animation-delay: 0.36s" x="224" y="66" width="10" height="24" rx="1.5" fill="#059669" />
+    <rect class="bar" style="animation-delay: 0.38s" x="238" y="51" width="10" height="39" rx="1.5" fill="#059669" />
+    <rect class="bar" style="animation-delay: 0.4s" x="252" y="81" width="10" height="9" rx="1.5" fill="#047857" />
+    <rect class="bar" style="animation-delay: 0.42s" x="266" y="87" width="10" height="3" rx="1.5" fill="#047857" />
+    <rect x="280" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="294" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="308" y="88" width="10" height="2" rx="1" fill="#21262d" />
     <rect x="322" y="88" width="10" height="2" rx="1" fill="#21262d" />
@@ -135,10 +135,10 @@
 
   <!-- X-Axis Labels -->
   <g transform="translate(32, 165)">
-    <text x="0" y="0" class="axis-tick mono">Dec 02</text>
-    <text x="105" y="0" class="axis-tick mono">Dec 09</text>
-    <text x="210" y="0" class="axis-tick mono">Dec 17</text>
-    <text x="315" y="0" class="axis-tick mono">Dec 24</text>
+    <text x="0" y="0" class="axis-tick mono">Dec 03</text>
+    <text x="105" y="0" class="axis-tick mono">Dec 10</text>
+    <text x="210" y="0" class="axis-tick mono">Dec 18</text>
+    <text x="315" y="0" class="axis-tick mono">Dec 25</text>
     <text x="405" y="0" class="axis-tick mono" fill="#10B981" font-weight="600">Today</text>
   </g>
 </svg>
